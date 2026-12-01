@@ -245,19 +245,20 @@ Institut des Technologies du Digital (ITD), Dakar, Senegal.
 
 November 2022 – March 2026.
 
+
 ---
 
 ## 07 — GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Christian190300&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=3156B8&icon_color=3156B8"/>
+<img width="49%" src="./profile/stats.svg" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Christian190300&layout=compact&hide_border=true&theme=transparent&title_color=3156B8"/>
+<img width="49%" src="./profile/top-langs.svg" alt="Most Used Languages"/>
 
 <br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=Christian190300&hide_border=true&theme=transparent&ring=3156B8&fire=3156B8&currStreakLabel=3156B8"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=Christian190300&hide_border=true&theme=transparent&ring=3156B8&fire=3156B8&currStreakLabel=3156B8" alt="GitHub Contribution Streak"/>
 
 </div>
 
