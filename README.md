@@ -18,10 +18,6 @@ Building reliable software and intuitive digital experiences.
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Christian190300&style=flat-square&color=3156B8&label=PROFILE+VIEWS"/>
-
 </div>
 
 ---
