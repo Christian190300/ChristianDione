@@ -22,7 +22,7 @@ Building reliable software and intuitive digital experiences.
 
 ---
 
-## 01 — PROFILE
+## 01 — PROFILE 
 
 I'm **Christian Dione**, a Full Stack Software Developer from Dakar, Senegal.
 
